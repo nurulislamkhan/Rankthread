@@ -1,0 +1,122 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 2,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "primary",
+                    "color": "#0ABFBC",
+                    "name": "Primary"
+                },
+                {
+                    "slug": "accent",
+                    "color": "#F5A623",
+                    "name": "Accent"
+                },
+                {
+                    "slug": "bg",
+                    "color": "#0D0D0D",
+                    "name": "Background"
+                },
+                {
+                    "slug": "surface",
+                    "color": "#1A1A2E",
+                    "name": "Surface"
+                },
+                {
+                    "slug": "text",
+                    "color": "#E8E8E8",
+                    "name": "Text"
+                }
+            ],
+            "custom": true,
+            "customDuotone": false,
+            "customGradient": true,
+            "defaultDuotone": false,
+            "defaultGradients": false,
+            "defaultPalette": false
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "'Plus Jakarta Sans', sans-serif",
+                    "slug": "heading",
+                    "name": "Plus Jakarta Sans"
+                },
+                {
+                    "fontFamily": "'Inter', sans-serif",
+                    "slug": "body",
+                    "name": "Inter"
+                }
+            ],
+            "customFontSize": true
+        },
+        "custom": {
+            "color": {
+                "primary": "#0ABFBC",
+                "accent": "#F5A623",
+                "bg": "#0D0D0D",
+                "surface": "#1A1A2E",
+                "text": "#E8E8E8"
+            },
+            "font": {
+                "heading": "'Plus Jakarta Sans', sans-serif",
+                "body": "'Inter', sans-serif"
+            }
+        },
+        "useRootPaddingAwareAlignments": true
+    },
+    "styles": {
+        "color": {
+            "background": "#0D0D0D",
+            "text": "#E8E8E8"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--custom--font--body)",
+            "fontSize": "1rem"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontFamily": "var(--wp--custom--font--heading)"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "#0ABFBC"
+                }
+            }
+        }
+    }
+}
